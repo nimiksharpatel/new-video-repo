@@ -1,0 +1,9 @@
+node_modules/
+.venvs/
+.env
+*.env.local
+media/
+out/
+output/
+renders/
+__pycache__/

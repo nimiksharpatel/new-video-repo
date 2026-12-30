@@ -1,0 +1,64 @@
+[submodule "vendor/GSAP"]
+	path = vendor/GSAP
+	url = https://github.com/greensock/GSAP.git
+	shallow = true
+[submodule "vendor/motion"]
+	path = vendor/motion
+	url = https://github.com/motiondivision/motion.git
+	shallow = true
+[submodule "vendor/lottie"]
+	path = vendor/lottie
+	url = https://github.com/diffusionstudio/lottie.git
+	shallow = true
+[submodule "vendor/three.js"]
+	path = vendor/three.js
+	url = https://github.com/mrdoob/three.js.git
+	shallow = true
+[submodule "vendor/react-three-fiber"]
+	path = vendor/react-three-fiber
+	url = https://github.com/pmndrs/react-three-fiber.git
+	shallow = true
+[submodule "vendor/hyperframes"]
+	path = vendor/hyperframes
+	url = https://github.com/heygen-com/hyperframes.git
+	shallow = true
+[submodule "vendor/remotion"]
+	path = vendor/remotion
+	url = https://github.com/remotion-dev/remotion.git
+	shallow = true
+[submodule "vendor/motion-canvas"]
+	path = vendor/motion-canvas
+	url = https://github.com/motion-canvas/motion-canvas.git
+	shallow = true
+[submodule "vendor/manim"]
+	path = vendor/manim
+	url = https://github.com/3b1b/manim.git
+	shallow = true
+[submodule "vendor/video-use"]
+	path = vendor/video-use
+	url = https://github.com/browser-use/video-use.git
+	shallow = true
+[submodule "vendor/FFmpeg"]
+	path = vendor/FFmpeg
+	url = https://github.com/FFmpeg/FFmpeg.git
+	shallow = true
+[submodule "vendor/auto-editor"]
+	path = vendor/auto-editor
+	url = https://github.com/WyattBlue/auto-editor.git
+	shallow = true
+[submodule "vendor/lossless-cut"]
+	path = vendor/lossless-cut
+	url = https://github.com/mifi/lossless-cut.git
+	shallow = true
+[submodule "vendor/whisper"]
+	path = vendor/whisper
+	url = https://github.com/openai/whisper.git
+	shallow = true
+[submodule "vendor/whisperX"]
+	path = vendor/whisperX
+	url = https://github.com/m-bain/whisperX.git
+	shallow = true
+[submodule "vendor/rembg"]
+	path = vendor/rembg
+	url = https://github.com/danielgatis/rembg.git
+	shallow = true
